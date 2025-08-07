@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вертикаль. Мебельный магазин</title>
+    <link rel="icon" type="image/x-icon" href="foto/favicon.ico">
+    <link rel="stylesheet" href="vert.css" />
+</head>
+<body>
+    <header>
+  <div class="logo">Вертикаль</div>
+  <ul class="menu">
+    <li><a href='#about'>О нас</a></li>
+    <li><a href='#items'>Товары</a></li>
+    <li><a href='#guarantee'>Гарантия</a></li>
+    <li><a href='#contact'>Контактные данные</a></li>
+  </ul>
+</header>
+<section id="about" class="about-section">
+  <h2>О нас</h2>
+  <p>
+    <strong>Магазин "Вертикаль"</strong> — это команда профессионалов, преданных делу создания качественной и экологичной мебели из натурального дерева.
+  </p>
+  <p>
+    Мы предлагаем широкий ассортимент деревянных изделий для вашего дома: шкафы, тумбы, кухонные гарнитуры и другие предметы интерьера, выполненные с вниманием к деталям и заботой о вашем комфорте.
+  </p>
+  <p>
+    Наша продукция производится с использованием только экологически чистых материалов, безопасных для здоровья и долговечных в эксплуатации.
+  </p>
+  <p>
+    В штате компании более <strong>10 опытных специалистов</strong>, которые знают своё дело и любят то, что делают. Благодаря их мастерству и опыту мы создаём мебель, которая служит годами и делает дом уютным.
+  </p>
+</section>
+<section class="products-section" id="items">
+  <h2>Наши товары</h2>
+
+  <div class="product-card">
+    <div class="product-images">
+      <div class="thumbnails">
+        <img src="foto/shkaf1.jpg" onclick="changeImage(this)">
+        <img src="foto/shkaf2.jpg" onclick="changeImage(this)">
+        <img src="foto/shkaf3.jpg" onclick="changeImage(this)">
+      </div>
+      <img id="main-image" src="foto/shkaf4.jpg" class="main-image" alt="Шкаф">
+    </div>
+
+    <div class="product-info">
+      <h3>Шкаф из натурального дерева</h3>
+      <p><strong>Прочный и стильный шкаф, идеально подходит для вашей спальни или гостиной. Выполнен вручную из экологически чистых материалов.</strong></p>
+       <p><strong>Прочный и элегантный шкаф, выполненный из натурального дуба.</strong></p>
+      <span class="price">159 000 ₸ </span>
+    </div>
+  </div>
+</section>
+
+<section class="product-wrapper2">
+  <div class="product-card2">
+    <div class="product-images2">
+      <div class="thumbnails2">
+        <img src="foto/dogma11.jpeg" onclick="changeImage2(this)">
+        <img src="foto/dogma2.jpg" onclick="changeImage2(this)">
+        <img src="foto/dogma3.jpg" onclick="changeImage2(this)">
+      </div>
+      <img src="foto/dogmamm.jpg" class="main-image2" alt="Стеллаж">
+    </div>
+
+    <div class="product-info2">
+      <h3>Стеллажи в Итальянском стиле Dogma</h3>
+      <p>
+        <strong>
+          Изящный стеллаж, вдохновлённый классическим итальянским дизайном. Гармоничное сочетание утончённых линий,
+          натурального дерева и безупречного качества делает его идеальным дополнением для гостиной, кабинета или кухни.
+        </strong>
+      </p>
+      <span class="price2">320.980 ₸</span>
+    </div>
+  </div>
+</section>
+
+<section class="product-wrapper3">
+  <div class="product-card3">
+    <div class="product-images3">
+      <div class="thumbnails3">
+        <img src="foto/stol1.jpg" onclick="changeImage3(this)">
+        <img src="foto/stol2.jpg" onclick="changeImage3(this)">
+        <img src="foto/stol3.jpg" onclick="changeImage3(this)">
+      </div>
+      <img src="foto/stol4.jpg" class="main-image3" alt="стол">
+    </div>
+
+    <div class="product-info3">
+      <h3>Стол письменный Авиньон в Французском стиле</h3>
+      <p>
+        <strong>
+          Элегантный письменный стол «Авиньон», выполненный во французском стиле, воплощает в себе изысканность и утонченную простоту. Мягкие линии, винтажные акценты и благородные оттенки создают атмосферу уюта и классической роскоши.
+          Идеально подходит для домашнего кабинета, гостиной или творческого пространства.
+        </strong>
+      </p>
+      <span class="price3">240.520 ₸</span>
+    </div>
+  </div>
+</section>
+
+
+<script>
+  function changeImage3(thumbnail) {
+    const productCard = thumbnail.closest('.product-card3');
+    const mainImage = productCard.querySelector('.main-image3');
+    mainImage.src = thumbnail.src;
+  }
+</script>
+
+
+<script>
+  function changeImage2(thumbnail) {
+    const productCard = thumbnail.closest('.product-card2');
+    const mainImage = productCard.querySelector('.main-image2');
+    mainImage.src = thumbnail.src;
+  }
+</script>
+
+<script>
+  function changeImage(element) {
+    const mainImg = document.getElementById("main-image");
+    mainImg.src = element.src;
+  }
+</script>
+
+<section id="guarantee" class="guarantee-section">
+  <div class="guarantee-content">
+    <h2>Гарантия качества</h2>
+    <p>
+      <strong>Мы уверены в качестве нашей продукции</strong>, поэтому предоставляем официальную гарантию на каждый товар.
+      Все изделия проходят строгий контроль, и мы гарантируем:
+    </p>
+    <ul>
+      <li>Безупречное качество материалов и сборки</li>
+      <li>Гарантийный срок от 12 до 36 месяцев в зависимости от категории товара</li>
+      <li>Возможность возврата или обмена в течение 14 дней при наличии заводского брака</li>
+      <li>Поддержку клиентов на всех этапах — от покупки до послепродажного обслуживания</li>
+    </ul>
+    <p>
+      <em>Мы ценим ваше доверие и стремимся предоставить только лучшее.</em>
+    </p>
+  </div>
+</section>
+
+<footer id="contact" class="site-footer">
+  <div class="footer-content">
+    <div class="footer-contact">
+      <p>Гланый номер телефона: <a href="tel:+77*67**08*9">+7 *56 *37 0*9</a></p>
+    </div>
+    <div class="footer-links">
+      <a href="https://t.me/yourchatlink" target="_blank" rel="noopener">Наш Telegram чат</a>
+      <a href="https://vk.com/yourgroup" target="_blank" rel="noopener">Наша Группа ВКонтакте</a>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">↑ Наверх</button>
+
+<script>
+  const scrollBtn = document.getElementById('scrollTopBtn');
+  let scrolledFromButton = false;
+
+  function scrollToTop() {
+    scrolledFromButton = true;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    // Подстраховка — сразу спрятать
+    scrollBtn.style.display = 'none';
+
+    // Ждём завершения скролла
+    setTimeout(() => {
+      scrolledFromButton = false;
+    }, 1000); // 1 секунда — время анимации
+  }
+
+  window.addEventListener('scroll', () => {
+    const scrollTop = window.scrollY || document.documentElement.scrollTop;
+    const windowHeight = window.innerHeight;
+    const docHeight = document.documentElement.scrollHeight;
+
+    // Показывать кнопку только если достигнут низ и не был клик на кнопку
+    if (scrollTop + windowHeight >= docHeight - 50 && !scrolledFromButton) {
+      scrollBtn.style.display = 'block';
+    } else {
+      scrollBtn.style.display = 'none';
+    }
+  });
+</script>
+
+
+
+</body>
+</html>
